@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Canberra Temperature Forecasting: Seven-day maximum temperature with LSTM and GRU">
+<rect width="1200" height="300" rx="20" fill="#122733"/>
+<rect x="52" y="52" width="42" height="6" rx="3" fill="#087F6D"/>
+<text x="52" y="98" fill="#9EB7C2" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">ANALYTICS CASE STUDY</text>
+<text x="50" y="170" fill="white" font-family="Arial,sans-serif" font-size="50" font-weight="bold">Canberra Temperature Forecasting</text>
+<text x="52" y="220" fill="#C8D8DD" font-family="Arial,sans-serif" font-size="24">Seven-day maximum temperature with LSTM and GRU</text>
+<rect x="1050" y="150" width="18" height="84" rx="6" fill="#087F6D" opacity="0.45"/>
+<rect x="1081" y="112" width="18" height="122" rx="6" fill="#087F6D" opacity="0.65"/>
+<rect x="1112" y="132" width="18" height="102" rx="6" fill="#087F6D" opacity="0.8"/>
+<rect x="1143" y="72" width="18" height="162" rx="6" fill="#087F6D" opacity="1"/>
+</svg>

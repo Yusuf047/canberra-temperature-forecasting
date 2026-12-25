@@ -1,0 +1,30 @@
+{
+  "data": "Canberra daily weather, 2010-01-01 to 2026-07-31",
+  "seed": 42,
+  "selected": {
+    "id": "G5",
+    "family": "GRU",
+    "factor": "Dropout",
+    "window": 30,
+    "units": 64,
+    "layers": 1,
+    "dropout": 0.2,
+    "epochs": 99
+  },
+  "test_forecast_origins": 937,
+  "test_MAE": 2.6184,
+  "test_MAE_95pct_block_bootstrap": [
+    2.301,
+    2.938
+  ],
+  "forecast_sd_over_observed_sd": {
+    "day_1": 0.879,
+    "day_7": 0.767
+  },
+  "versions": {
+    "python": "3.13.18",
+    "tensorflow": "2.22.1",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2"
+  }
+}
